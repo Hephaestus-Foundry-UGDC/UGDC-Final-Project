@@ -8,8 +8,8 @@
 | Project title | Lanternwake |
 | Project ID | `lanternwake` |
 | School year | 2026–2027 |
+| Team lead | Mira Chen |
 | Team members | Mira Chen, Arun Patel |
-| Roles | Gameplay and systems programming; art, interface, and audio |
 | Engine / tools | Unity, C#, Krita, Audacity |
 | Target platform | Windows |
 | Build version | 1.0.0 — submitted build |
@@ -263,12 +263,12 @@ The most important production decision was reducing scope. We chose to finish th
 
 ## 8. Team and contributions
 
-| Team member | Role | Specific contribution |
-|---|---|---|
-| Mira Chen | Gameplay and systems programming | Player controller, interaction interface, mirror logic, beam checks, receiver and shutter systems |
-| Arun Patel | Art, interface, and audio | Environment models, material direction, interaction prompts, note interface, sound effects, and ambient audio |
+| Team member | What they worked on |
+|---|---|
+| Mira Chen | Player controller, interaction interface, mirror logic, beam checks, receiver and shutter systems |
+| Arun Patel | Environment models, material direction, interaction prompts, note interface, sound effects, and ambient audio |
 
-Both members reviewed puzzle layouts and tested the complete build. The table separates primary responsibilities; it does not imply that either member worked only within one area.
+Both members also reviewed puzzle layouts and tested the complete build.
 
 ---
 
